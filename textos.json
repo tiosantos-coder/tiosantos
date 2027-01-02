@@ -1,6 +1,27 @@
 {
   "microtextos": [
     {
+      "id": "musica-boa-brasileira-que-quase-ninguem-ouviu-cantar",
+      "data": "2027-01-02",
+      "titulo": "Música boa brasileira que quase ninguém ouviu cantar",
+      "tipo": "Comentário cultural",
+      "resumo": "Uma lei reconheceu o Roraimeira, e um vídeo antigo de Goiás me fez perguntar por que conhecemos tão pouco esses artistas.",
+      "imagem": "/img/musica-boa-brasileira-que-quase-ninguem-ouviu-cantar.jpg",
+      "imagem_alt": "Ilustração colorida com três rostos de pintura corporal indígena, em homenagem a Jaider Esbell",
+      "legenda": "Homenagem ao artista Macuxi Jaider Esbell, de Roraima. Ilustração de Alexandre Guimarães, publicada na revista Farol, 2021.",
+      "videos": [
+        {
+          "titulo": "Makunaimando, com Zeca Preto e Neuber Uchôa, do Movimento Roraimeira",
+          "url": "https://www.youtube.com/watch?v=YQIrzvFKGKg"
+        },
+        {
+          "titulo": "Frutos da Terra, com Marcelo Barra, Maria Eugênia, Pádua e outros artistas de Goiás",
+          "url": "https://www.youtube.com/watch?v=MD-sIrhode4"
+        }
+      ],
+      "texto": "No dia 28 de dezembro o presidente Lula sancionou a Lei 15.604, que reconhece o Movimento Roraimeira como manifestação da cultura nacional. Fiquei feliz com a notícia. Depois pensei em quanta gente leu aquilo e precisou perguntar o que era Roraimeira.\n\nO movimento começou em Boa Vista, em 1984. Zeca Preto, Eliakin Rufino e Neuber Uchôa resolveram cantar a comida, os bichos, a paisagem e os costumes de Roraima, misturando influências indígenas, caribenhas e nordestinas. Muita gente dizia que aquela terra não tinha cultura, e as músicas deles ajudaram a mudar essa conversa.\n\nDias antes da lei, tinha chegado no meu celular um vídeo antigo do programa Frutos da Terra, de Goiás. Era um palco cheio de gente cantando gabiroba, pitanga e murici. Fui atrás dos nomes e encontrei Marcelo Barra, Maria Eugênia, Juraildes da Cruz, Pádua, Indiara, Lucas Faria, Gustavo Veiga e mais uma dezena de artistas. Fiquei me perguntando por que o Brasil conhece tão pouco essa turma.\n\nMarcelo Barra, por exemplo, tinha 16 anos quando venceu um festival em Goiânia com \"Araguaia\", música do irmão, Rinaldo. No ano seguinte a canção já estava num disco da Fafá de Belém. Pádua fez \"Louca Magia\" para Indiara cantar, e ele conta que a música virou quase um hino para goianos e tocantinenses. No resto do país, pouca gente soube dela.\n\nUm ano depois do disco com \"Louca Magia\", outro sucesso goiano, \"Entre Tapas e Beijos\", vendeu um milhão de cópias. Minha queixa é que sobrou pouco espaço para os outros. Em 1987 as próprias gravadoras calculavam que dez em cada doze músicas das rádios AM eram sertanejas.\n\nA indústria cultural escolhe um produto, repete até virar costume e depois diz que é o gosto do povo. Quando aceita um artista regional, costuma pedir que ele se fantasie. A Globo tentou folclorizar o goiano João Caetano até na roupa, e ele não aceitou. Hoje o agronejo canta um campo de máquina e tecnologia, bem distante daquele das frutas do Cerrado.\n\nHouve outros motivos. Os festivais que revelavam gente nova foram acabando e os bares pagavam mal. Maria Eugênia conta ainda que foi boicotada por rádios locais em 2010, no mesmo ano em que sua voz abria uma novela da Globo.\n\nCom o streaming, alguma coisa melhorou. Gustavo Veiga lembra que pouquíssimas rádios tocavam esse tipo de música e diz que as plataformas levam o trabalho autoral muito mais longe. Na mesma entrevista, contou que recebeu 63 reais de direitos autorais naquele mês. Nas listas dos mais ouvidos, o sertanejo e o funk continuam ocupando a maior parte dos lugares.\n\nAs músicas dessa turma estão lá, mas eu só cheguei nelas porque alguém me mandou um vídeo. Uma moça que compõe hoje em Goiânia ou em Boa Vista pode publicar sua canção para o mundo inteiro e continuar desconhecida no próprio bairro.\n\nPor isso volto à lei. O reconhecimento do Roraimeira veio 42 anos depois, e os três puderam comemorar. Achei justo. Agora queria ver essas músicas tocando na rádio, na escola e na festa da cidade, em Roraima e em Goiás. O streaming pode ajudar nisso, se alguém apresentar esses artistas a quem ainda não conhece. Sozinho, eu não sei se ele dá conta. Vc acha que dá?\n\ntiosantos"
+    },
+    {
       "id": "em-defesa-da-soberania-de-cuba",
       "data": "2026-12-29",
       "titulo": "Em defesa da soberania de Cuba",

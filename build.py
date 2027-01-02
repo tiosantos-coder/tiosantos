@@ -9,7 +9,8 @@ Só usa a biblioteca padrão do Python.
 
 Para publicar um microtexto novo: acrescente a entrada em textos.json
 (id, data AAAA-MM-DD, titulo, tipo, resumo, texto; opcionais: imagem, card,
-video, destaque) e rode este arquivo de novo.
+video, videos, legenda, imagem_alt, destaque) e rode este arquivo de novo.
+"videos" é uma lista de {"titulo", "url"} do YouTube: cada um ganha player e link.
 """
 import html
 import json
@@ -232,6 +233,21 @@ def midia_micro(m):
     return f'<video controls preload="metadata"><source src="{e(v)}" type="video/mp4">Seu navegador não reproduz este vídeo.</video>'
 
 
+def videos_micro(m):
+    """Bloco final com um ou mais vídeos do YouTube, cada um com player e link."""
+    vs = m.get("videos") or []
+    if not vs:
+        return ""
+    saida = ["<h3>Para ouvir e ver</h3>"]
+    for v in vs:
+        vid = re.search(r"(?:v=|youtu\.be/|embed/)([\w-]{11})", v["url"]).group(1)
+        saida.append(f'<div class="video-caixa"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{e(v["titulo"])}" loading="lazy" '
+                     'referrerpolicy="strict-origin-when-cross-origin" '
+                     'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
+                     f'<p class="nota">{e(v["titulo"])}<br><a href="{e(v["url"])}" target="_blank" rel="noopener">Assistir no YouTube</a></p>')
+    return "\n".join(saida)
+
+
 def item_lista(m):
     return (f'<li data-tipo="{e(m["tipo"])}"><p class="meta"><span>{data_curta(m["data"])}</span><span>{e(m["tipo"])}</span></p>'
             f'<div><h3><a href="/textos/{m["id"]}.html">{e(m["titulo"])}</a></h3>'
@@ -243,7 +259,8 @@ def paginas_micro(ms):
         caminho = f"textos/{m['id']}.html"
         img = m.get("imagem")
         card = m.get("card") or img or CARD_PADRAO
-        figura = (f'<figure class="artigo-imagem"><img src="{e(img)}" alt="" decoding="async"></figure>' if img else "")
+        figura = (f'<figure class="artigo-imagem"><img src="{e(img)}" alt="{e(m.get("imagem_alt", ""))}" decoding="async">'
+                  + (f'<figcaption>{e(m["legenda"])}</figcaption>' if m.get("legenda") else "") + "</figure>" if img else "")
         mais_novo = ms[i - 1] if i > 0 else None
         mais_velho = ms[i + 1] if i + 1 < len(ms) else None
         viz = vizinhos(
@@ -260,7 +277,7 @@ def paginas_micro(ms):
 {figura}
 <div class="prosa">
 {corpo_micro(m)}
-{midia_micro(m)}
+{midia_micro(m)}{videos_micro(m)}
 </div>
 {partilha(m['titulo'], m['resumo'], caminho)}
 {comentario(m['titulo'])}
